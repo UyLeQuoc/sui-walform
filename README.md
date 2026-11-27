@@ -3,6 +3,8 @@
 [![Walrus Session 2 — 1st Place](https://img.shields.io/badge/Walrus%20Session%202-%F0%9F%8F%86%201st%20Place-D4AF37?style=for-the-badge)](https://www.walrus.xyz)
 [![Sui Overflow 2026](https://img.shields.io/badge/Sui%20Overflow%202026-Submission-4da2ff?style=for-the-badge)](https://overflow.sui.io)
 
+<img src="docs/assets/walform-cover.jpg" width="100%" alt="WalForm: a form builder whose forms, submissions and access rules live on Sui, Walrus and Seal.">
+
 **Build forms that can't be taken down. Own the data. Encrypt by default.**
 
 WalForm is a decentralized form builder on Sui. Creators get drag-and-drop authoring; respondents get mainstream UX (any wallet or Google-via-zkLogin); and every form, every submission, every access rule lives on Sui, Walrus, and Seal. No operator can suspend your form. No server can read your submissions. Not even us.
